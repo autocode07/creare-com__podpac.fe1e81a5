@@ -470,7 +470,7 @@ class NearestPreview(NearestNeighbor):
 
 
 @common_doc(COMMON_INTERPOLATE_DOCS)
-class Rasterio(Interpolator):
+class Rasterio():
     """Rasterio Interpolation
     
     Attributes
