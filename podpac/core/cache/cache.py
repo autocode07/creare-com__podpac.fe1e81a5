@@ -507,25 +507,6 @@ class DiskCacheStore(CacheStore):
         filename = filename + '.' + self._extension
         return os.path.join(self.cache_dir(node), filename)
 
-    def cache_path(self, node, key, coordinates):
-        """Filepath for storing cached data for specified node,key,coordinates
-        
-        Parameters
-        ----------
-        node : podpac.core.node.Node
-            Description
-        key : str
-            Description
-        coordinates : podpac.core.coordinates.coordinates.Coordinates
-            Description
-        
-        Returns
-        -------
-        TYPE : str
-            filename (including containing directory)
-        """
-        return os.path.join(self.cache_dir(node), self.cache_filename(node, key, coordinates))
-
     def cleanse_filename_str(self, s):
         """Remove/replace characters from string `s` that could could interfere with proper functioning of cache if used to construct cache filenames.
         
